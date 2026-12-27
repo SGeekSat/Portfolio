@@ -22,3 +22,12 @@ If you want this at `https://sgeeksat.github.io/`, name the repository exactly `
 - Replace the publication note with the actual publication title and URL when you have a separate link. The URL supplied for publication was the same Deep-ML practice portfolio URL.
 - Add project-specific GitHub repository links to individual cards when you want to showcase source code directly.
 - The résumé PDF is included in `assets/` and linked from the hero section.
+
+
+## Recent updates
+- Added a hand-drawn, pastel illustrated avatar inspired by the supplied photo (not a photorealistic face).
+- Added an IEEE Xplore publication card for “Development of Multilayered Authentication System”.
+- Added a Learn With Surat teaching section linking to the YouTube channel.
+- Added a persistent dark-mode toggle (dark plum and dusty rose).
+
+Keep `index.html`, `styles.css`, `script.js`, and the `assets/` folder together in the repository root.
