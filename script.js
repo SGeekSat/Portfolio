@@ -40,3 +40,24 @@ themeToggle.addEventListener('click', () => {
   localStorage.setItem('surat-portfolio-theme', next);
   updateThemeButton();
 });
+
+
+// Gentle reveal-on-scroll animation with a reduced-motion fallback.
+const revealTargets = document.querySelectorAll(
+  '.intro-grid, .section-heading, .filter-row, .project-card, .publication-card, .timeline-item, .education-list article, .tool-group, .cert-card, .teaching-grid, .beyond-grid, .link-card, .contact-inner'
+);
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  revealTargets.forEach((element, index) => {
+    element.classList.add('js-reveal');
+    element.style.setProperty('--reveal-delay', `${(index % 4) * 85}ms`);
+  });
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -45px 0px' });
+  revealTargets.forEach((element) => revealObserver.observe(element));
+}
