@@ -352,3 +352,10 @@ body[data-theme="dark"] .scroll-progress-star {
         transition: none;
     }
 }
+
+.ambient-one,
+.ambient-two,
+.sticker-one,
+.contact-spark {
+    translate: 0 var(--parallax-y, 0px);
+}
