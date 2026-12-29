@@ -1,182 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f8f5ef" />
-  <meta name="description" content="Surat Satsangi — AI/ML engineer, researcher and curious builder. Explore projects in machine learning, GenAI, NLP and data analytics." />
-  <title>Surat Satsangi | AI/ML Engineer & Curious Builder</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171326">
+  <meta name="description" content="Surat Satsangi — AI/ML engineer, researcher and curious builder.">
+  <title>Surat Satsangi — Building curious things</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Surat Satsangi home"><span class="brand-mark">s.</span><span>surat satsangi</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#teaching">Teaching</a><a href="#beyond-code">Beyond code</a><a href="#contact" class="nav-contact">Say hello <span>↗</span></a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-moon">☾</span><span class="theme-sun">☼</span></button>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section-wrap" id="home">
+<div class="grain" aria-hidden="true"></div>
+<div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Surat Satsangi home"><span class="brand-mark">S.</span><span>SURAT SATSANGI</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#about">About</a><a href="#work">Selected work</a><a href="#research">Research</a><a href="#experience">Journey</a><a href="#certifications">Credentials</a><a href="#teaching">Learn</a><a href="#beyond-code">Elsewhere</a><a class="nav-contact" href="#contact">Let’s talk ↗</a>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span class="theme-moon">☾</span><span class="theme-sun">☼</span></button>
+  </nav>
+</header>
+<main>
+<section class="hero section-wrap" id="home">
   <div class="hero-copy">
-    <div class="eyebrow">
-      <span class="status-dot"></span>
-      OPEN TO OPPORTUNITIES
-      <span class="eyebrow-line"></span>
-      AGRA, INDIA
-    </div>
-
-    <h1>
-      I build ideas<br />
-      into <span class="serif-accent">intelligent</span><br />
-      <span class="highlight-word">experiences.</span>
-    </h1>
-
-    <p class="hero-sub">
-      AI/ML engineer and analytical thinker exploring machine learning,
-      Generative AI and data. I enjoy turning complex questions into
-      useful, thoughtful technology.
-    </p>
-
-    <div class="hero-actions">
-      <a class="button button-dark" href="#work">
-        Explore my work <span>↘</span>
-      </a>
-      <a class="text-link"
-         href="assets/Surat%20Satsangi%20Resume.pdf"
-         target="_blank"
-         rel="noopener">
-        View résumé <span>↗</span>
-      </a>
-    </div>
-
-    <div class="hero-footnote">
-      <span class="tiny-star">✳</span>
-      currently exploring ML · GenAI · NLP · thoughtful tech
-    </div>
+    <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <span class="eyebrow-line"></span> AGRA, INDIA</div>
+    <p class="hero-pretitle">A LITTLE LOGIC. A LOT OF CURIOSITY.</p>
+    <h1>I make ideas<br>do <span class="serif-accent">interesting</span><br><span class="highlight-word">things.</span></h1>
+    <p class="hero-sub">AI/ML engineer and analytical thinker exploring machine learning, Generative AI and data. I enjoy turning complex questions into useful, thoughtful technology.</p>
+    <div class="hero-actions"><a class="button button-dark" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="assets/Surat%20Satsangi%20Resume.pdf" target="_blank" rel="noopener">View résumé ↗</a></div>
+    <div class="hero-footnote"><span class="tiny-star">✳</span> currently exploring ML · GenAI · NLP · thoughtful tech</div>
   </div>
-
-  <div class="hero-art avatar-stage"
-       aria-label="An illustrated character inspired by Surat">
-    <span class="avatar-sticker sticker-one" aria-hidden="true">✳</span>
-    <span class="avatar-sticker sticker-two">hi, nice to meet you!</span>
-    <img
-      class="avatar-illustration"
-      src="assets/surat-doodle.png"
-      alt="Illustrated character with dark wavy hair and a red scarf, sitting with a laptop"
-    />
+  <div class="hero-art avatar-stage" id="heroArt" aria-label="Illustrated character inspired by Surat">
+    <div class="art-backdrop"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+    <span class="orbit-label label-a">THINK / MAKE / REPEAT</span><span class="orbit-label label-b">✳  curiosity inside</span>
+    <span class="floating-token token-a">01 <small>IDEAS</small></span><span class="floating-token token-b">AI × HUMAN</span>
+    <span class="avatar-sticker sticker-one">✳</span><span class="avatar-sticker sticker-two">hi, nice to meet you!</span>
+    <img class="avatar-illustration" src="assets/surat-doodle.png" alt="Illustrated character with dark wavy hair and a red scarf, sitting with a laptop">
     <span class="avatar-caption">FIG. 01 — LEARN · BUILD · REPEAT</span>
   </div>
-
-  <a class="scroll-cue" href="#about">
-    <span></span> SCROLL TO EXPLORE
-  </a>
+  <a class="scroll-cue" href="#about"><span></span> KEEP EXPLORING</a>
+  <div class="hero-side-note">PORTFOLIO / 2026</div>
 </section>
 
-    <section class="intro section-wrap" id="about">
-      <div class="section-kicker">01 / A LITTLE INTRODUCTION</div>
-      <div class="intro-grid">
-        <h2>Part engineer.<br/>Part <span class="serif-accent">storyteller.</span><br/>Entirely curious.</h2>
-        <div class="intro-text"><p>I’m a postgraduate in Engineering Systems (Computer Science) with a background in Computer Science and a soft spot for problems that need both structured thinking and a little experimentation.</p><p>My work moves across machine learning, deep learning, NLP, Generative AI and data analytics — from building adaptive systems to asking whether a model’s results actually mean what we think they mean.</p><p class="small-note">Outside the terminal: reading, writing, digital art, music, and collecting far too many ideas for later.</p><div class="quick-facts"><div><strong>9.57</strong><span>M.Sc. CGPA</span></div><div><strong>7+</strong><span>Projects explored</span></div><div><strong>∞</strong><span>Things to learn</span></div></div></div>
-      </div>
-    </section>
+<section class="intro section-wrap" id="about">
+  <div class="section-kicker">01 / A LITTLE INTRODUCTION <span>✳</span></div>
+  <div class="intro-grid"><h2>Part engineer.<br>Part <span class="serif-accent">storyteller.</span><br>Entirely curious.</h2>
+    <div class="intro-text"><p>I’m a postgraduate in Engineering Systems (Computer Science) with a background in Computer Science and a soft spot for problems that need both structured thinking and a little experimentation.</p><p>My work moves across machine learning, deep learning, NLP, Generative AI and data analytics — from building adaptive systems to asking whether a model’s results actually mean what we think they mean.</p><p class="small-note">Outside the terminal: reading, writing, digital art, music, and collecting far too many ideas for later.</p>
+    <div class="quick-facts"><div><strong>9.57</strong><span>M.Sc. CGPA</span></div><div><strong>7+</strong><span>Projects explored</span></div><div><strong>∞</strong><span>Things to learn</span></div></div></div>
+  </div>
+  <div class="marquee" aria-label="Areas of interest"><div class="marquee-track"><span>INTELLIGENT SYSTEMS ✳ MACHINE LEARNING ✳ GENERATIVE AI ✳ NLP ✳ DATA STORIES ✳</span><span>INTELLIGENT SYSTEMS ✳ MACHINE LEARNING ✳ GENERATIVE AI ✳ NLP ✳ DATA STORIES ✳</span></div></div>
+</section>
 
-    <section class="work-section" id="work">
-      <div class="section-wrap">
-        <div class="section-heading"><div><div class="section-kicker">02 / SELECTED WORK</div><h2>Things I’ve <span class="serif-accent">built & explored.</span></h2></div><p>A selection of projects across intelligent systems, applied machine learning and analytical problem-solving.</p></div>
-        <div class="filter-row" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work <span>08</span></button><button class="filter" data-filter="ml">Machine learning</button><button class="filter" data-filter="genai">AI & analytics</button><button class="filter" data-filter="nlp">NLP & security</button></div>
-        <div class="project-grid" id="projectGrid">
-          <article class="project-card featured" data-category="ml"><div class="project-visual visual-mcas"><span class="visual-label">SYSTEMS + OPTIMISATION</span><div class="scheduler"><div class="sched-top"><span>process queue</span><span>● ● ●</span></div><div class="process p1">P1 <i></i></div><div class="process p2">P2 <i></i></div><div class="process p3">P3 <i></i></div><div class="sched-bottom">entropy → adaptive decisions</div></div><span class="visual-index">01</span></div><div class="project-info"><div class="project-type">FLAGSHIP PROJECT · MACHINE LEARNING</div><h3>MCAS — Adaptive CPU Scheduling</h3><p>An adaptive scheduling framework combining multi-criteria optimisation, Shannon entropy and ML-based workload prediction, with SHAP explainability and a Streamlit simulation dashboard.</p><div class="tags"><span>Python</span><span>Random Forest</span><span>LSTM</span><span>SHAP</span><span>Streamlit</span></div></div></article>
-          <article class="project-card" data-category="genai"><div class="project-visual visual-tomato"><span class="visual-label">ANALYTICS CASE STUDY</span><div class="chart-art"><div class="chart-head">BOOST / INCREMENTALITY</div><div class="chart-bars"><i style="height:42%"></i><i style="height:65%"></i><i style="height:54%"></i><i style="height:83%"></i><i style="height:70%"></i><i style="height:92%"></i></div><div class="chart-axis"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span></div></div><span class="visual-index">02</span></div><div class="project-info"><div class="project-type">BUSINESS ANALYTICS · EXPERIMENTATION</div><h3>Tomato Ads — Incrementality Analysis</h3><p>Investigated whether paid restaurant ads drove genuinely incremental GMV, using a staggered city rollout, SQL/Python analysis and difference-in-differences reasoning.</p><div class="tags"><span>SQL</span><span>DuckDB</span><span>Python</span><span>Experimentation</span><span>Streamlit</span></div></div></article>
-          <article class="project-card" data-category="genai"><div class="project-visual visual-fem"><span class="visual-label">HUMAN-CENTRED AI</span><div class="fem-orbit"><span>mood</span><span>sleep</span><span>cycle</span><span>nutrition</span><b>f.</b></div><span class="visual-index">03</span></div><div class="project-info"><div class="project-type">PREDICTIVE ANALYTICS</div><h3>Femlytics — Holistic Wellness Insights</h3><p>A unified analytics concept bringing lifestyle, mood, sleep, nutritional and menstrual data together to explore patterns and generate personalised, non-diagnostic insights.</p><div class="tags"><span>Machine Learning</span><span>Analytics</span><span>Personalisation</span></div></div></article>
-          <article class="project-card" data-category="ml"><div class="project-visual visual-cogni"><span class="visual-label">SIGNALS → INSIGHTS</span><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mood-pill">mood patterns ↗</div><span class="visual-index">04</span></div><div class="project-info"><div class="project-type">PREDICTIVE ANALYTICS</div><h3>CogniTune — Cognitive Load & Mood</h3><p>Explored mood prediction through listening behaviour, using signals such as skip rate, genre and listening duration to build an analytics-led experience.</p><div class="tags"><span>Predictive Analytics</span><span>Behavioural Data</span><span>ML</span></div></div></article>
-          <article class="project-card" data-category="ml"><div class="project-visual visual-space"><span class="visual-label">SPACE DATA / ML</span><div class="planet planet-a"></div><div class="planet planet-b"></div><div class="satellite">✣</div><div class="space-path"></div><span class="visual-index">05</span></div><div class="project-info"><div class="project-type">CLASSIFICATION + PREDICTION</div><h3>Satellite Orbit Mining & Prediction</h3><p>Applied machine learning to cluster and classify satellites using orbital parameters, exploring patterns relevant to orbit prediction.</p><div class="tags"><span>Python</span><span>Clustering</span><span>Classification</span></div></div></article>
-          <article class="project-card" data-category="nlp"><div class="project-visual visual-news"><span class="visual-label">LANGUAGE + TRUST</span><div class="news-sheet"><div class="news-line long"></div><div class="news-line"></div><div class="news-line short"></div><div class="verdict"><span>✓</span> REAL <b>/</b> FAKE</div></div><span class="visual-index">06</span></div><div class="project-info"><div class="project-type">NLP · MISINFORMATION</div><h3>Multilingual Fake News Detection</h3><p>A text classification system designed to identify real or fake news across languages, with misinformation trend tracking.</p><div class="tags"><span>NLP</span><span>Classification</span><span>Text Analytics</span></div></div></article>
-          <article class="project-card" data-category="nlp"><div class="project-visual visual-sec"><span class="visual-label">SECURITY + COMPUTER VISION</span><div class="lock-art">⌑<div class="digit-grid"><i>1</i><i>0</i><i>1</i><i>✓</i></div></div><span class="visual-index">07</span></div><div class="project-info"><div class="project-type">AUTHENTICATION</div><h3>Secure Digit Authentication</h3><p>Combined multi-factor authentication concepts with handwritten digit recognition to explore stronger verification for financial applications.</p><div class="tags"><span>Computer Vision</span><span>MFA</span><span>Security</span></div></div></article>
-          <article class="project-card" data-category="nlp"><div class="project-visual visual-key"><span class="visual-label">NLP + INFORMATION ACCESS</span><div class="keyword-cloud"><b>courses</b><span>extract</span><i>keywords</i><em>search</em><small>discover</small></div><span class="visual-index">08</span></div><div class="project-info"><div class="project-type">NLP · WEB SCRAPING</div><h3>Course Keyword Extraction</h3><p>Scraped official department websites and used NLP keyword extraction to make course information easier for students to find.</p><div class="tags"><span>Python</span><span>BeautifulSoup</span><span>NLP</span></div></div></article>
-        </div>
-        <div class="more-work"><span>More experiments, code and learning notes live on</span><a href="https://github.com/SGeekSat" target="_blank" rel="noopener">GitHub ↗</a></div>
-      </div>
-    </section>
+<section class="work-section" id="work"><div class="section-wrap">
+  <div class="section-heading"><div><div class="section-kicker">02 / SELECTED WORK</div><h2>Things I’ve <span class="serif-accent">built & explored.</span></h2></div><p>A selection of projects across intelligent systems, applied machine learning and analytical problem-solving.</p></div>
+  <div class="filter-row" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work <span>08</span></button><button class="filter" data-filter="ml">Machine learning</button><button class="filter" data-filter="genai">AI & analytics</button><button class="filter" data-filter="nlp">NLP & security</button></div>
+  <div class="project-grid" id="projectGrid">
+    <article class="project-card featured" data-category="ml"><div class="project-visual visual-mcas"><span class="visual-label">SYSTEMS + OPTIMISATION</span><div class="scheduler"><div class="sched-top"><span>process queue</span><span>● ● ●</span></div><div class="process p1">P1 <i></i></div><div class="process p2">P2 <i></i></div><div class="process p3">P3 <i></i></div><div class="sched-bottom">entropy → adaptive decisions</div></div><span class="visual-index">01</span></div><div class="project-info"><div class="project-type">FLAGSHIP PROJECT · MACHINE LEARNING</div><h3>MCAS — Adaptive CPU Scheduling</h3><p>An adaptive scheduling framework combining multi-criteria optimisation, Shannon entropy and ML-based workload prediction, with SHAP explainability and a Streamlit simulation dashboard.</p><div class="tags"><span>Python</span><span>Random Forest</span><span>LSTM</span><span>SHAP</span><span>Streamlit</span></div></div></article>
+    <article class="project-card" data-category="genai"><div class="project-visual visual-tomato"><span class="visual-label">ANALYTICS CASE STUDY</span><div class="chart-art"><div class="chart-head">BOOST / INCREMENTALITY</div><div class="chart-bars"><i style="height:42%"></i><i style="height:65%"></i><i style="height:54%"></i><i style="height:83%"></i><i style="height:70%"></i><i style="height:92%"></i></div><div class="chart-axis"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span></div></div><span class="visual-index">02</span></div><div class="project-info"><div class="project-type">BUSINESS ANALYTICS · EXPERIMENTATION</div><h3>Tomato Ads — Incrementality Analysis</h3><p>Investigated whether paid restaurant ads drove genuinely incremental GMV, using a staggered city rollout, SQL/Python analysis and difference-in-differences reasoning.</p><div class="tags"><span>SQL</span><span>DuckDB</span><span>Python</span><span>Experimentation</span><span>Streamlit</span></div></div></article>
+    <article class="project-card" data-category="genai"><div class="project-visual visual-fem"><span class="visual-label">HUMAN-CENTRED AI</span><div class="fem-orbit"><span>mood</span><span>sleep</span><span>cycle</span><span>nutrition</span><b>f.</b></div><span class="visual-index">03</span></div><div class="project-info"><div class="project-type">PREDICTIVE ANALYTICS</div><h3>Femlytics — Holistic Wellness Insights</h3><p>A unified analytics concept bringing lifestyle, mood, sleep, nutritional and menstrual data together to explore patterns and generate personalised, non-diagnostic insights.</p><div class="tags"><span>Machine Learning</span><span>Analytics</span><span>Personalisation</span></div></div></article>
+    <article class="project-card" data-category="ml"><div class="project-visual visual-cogni"><span class="visual-label">SIGNALS → INSIGHTS</span><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mood-pill">mood patterns ↗</div><span class="visual-index">04</span></div><div class="project-info"><div class="project-type">PREDICTIVE ANALYTICS</div><h3>CogniTune — Cognitive Load & Mood</h3><p>Explored mood prediction through listening behaviour, using signals such as skip rate, genre and listening duration to build an analytics-led experience.</p><div class="tags"><span>Predictive Analytics</span><span>Behavioural Data</span><span>ML</span></div></div></article>
+    <article class="project-card" data-category="ml"><div class="project-visual visual-space"><span class="visual-label">SPACE DATA / ML</span><div class="planet planet-a"></div><div class="planet planet-b"></div><div class="satellite">✣</div><div class="space-path"></div><span class="visual-index">05</span></div><div class="project-info"><div class="project-type">CLASSIFICATION + PREDICTION</div><h3>Satellite Orbit Mining & Prediction</h3><p>Applied machine learning to cluster and classify satellites using orbital parameters, exploring patterns relevant to orbit prediction.</p><div class="tags"><span>Python</span><span>Clustering</span><span>Classification</span></div></div></article>
+    <article class="project-card" data-category="nlp"><div class="project-visual visual-news"><span class="visual-label">LANGUAGE + TRUST</span><div class="news-sheet"><div class="news-line long"></div><div class="news-line"></div><div class="news-line short"></div><div class="verdict"><span>✓</span> REAL <b>/</b> FAKE</div></div><span class="visual-index">06</span></div><div class="project-info"><div class="project-type">NLP · MISINFORMATION</div><h3>Multilingual Fake News Detection</h3><p>A text classification system designed to identify real or fake news across languages, with misinformation trend tracking.</p><div class="tags"><span>NLP</span><span>Classification</span><span>Text Analytics</span></div></div></article>
+    <article class="project-card" data-category="nlp"><div class="project-visual visual-sec"><span class="visual-label">SECURITY + COMPUTER VISION</span><div class="lock-art">⌑<div class="digit-grid"><i>1</i><i>0</i><i>1</i><i>✓</i></div></div><span class="visual-index">07</span></div><div class="project-info"><div class="project-type">AUTHENTICATION</div><h3>Secure Digit Authentication</h3><p>Combined multi-factor authentication concepts with handwritten digit recognition to explore stronger verification for financial applications.</p><div class="tags"><span>Computer Vision</span><span>MFA</span><span>Security</span></div></div></article>
+    <article class="project-card" data-category="nlp"><div class="project-visual visual-key"><span class="visual-label">NLP + INFORMATION ACCESS</span><div class="keyword-cloud"><b>courses</b><span>extract</span><i>keywords</i><em>search</em><small>discover</small></div><span class="visual-index">08</span></div><div class="project-info"><div class="project-type">NLP · WEB SCRAPING</div><h3>Course Keyword Extraction</h3><p>Scraped official department websites and used NLP keyword extraction to make course information easier for students to find.</p><div class="tags"><span>Python</span><span>BeautifulSoup</span><span>NLP</span></div></div></article>
+  </div><div class="more-work"><span>More experiments, code and learning notes live on</span><a href="https://github.com/SGeekSat" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div></section>
 
-    <section class="research-section section-wrap" id="research">
-      <div class="section-kicker">03 / RESEARCH & PUBLICATIONS</div>
-      <div class="section-heading"><h2>Curiosity, <span class="serif-accent">put into research.</span></h2><p>Research work exploring practical approaches to security and authentication.</p></div>
-      <article class="publication-card">
-        <div class="publication-mark" aria-label="IEEE">✦ IEEE</div>
-        <div class="publication-copy">
-          <span class="project-type">IEEE XPLORE · DELCON 2024</span>
-          <h3>Development of Multilayered Authentication System</h3>
-          <p class="publication-authors">Surat Satsangi · Preetvanti Singh</p>
-          <p>Published in DELCON 2024, IEEE Delhi Section. Research on a multilayered approach to authentication and system security.</p>
-          <a class="button button-dark" href="https://ieeexplore.ieee.org/document/10866605/" target="_blank" rel="noopener">Read on IEEE Xplore <span>↗</span></a>
-        </div>
-        <div class="publication-doodle" aria-hidden="true">⌑<span>✳</span></div>
-      </article>
-    </section>
+<section class="research-section section-wrap" id="research"><div class="section-kicker">03 / RESEARCH & PUBLICATIONS</div><div class="section-heading"><h2>Curiosity, <span class="serif-accent">put into research.</span></h2><p>Research work exploring practical approaches to security and authentication.</p></div><article class="publication-card"><div class="publication-mark" aria-label="IEEE">✦ IEEE</div><div class="publication-copy"><span class="project-type">IEEE XPLORE · DELCON 2024</span><h3>Development of Multilayered Authentication System</h3><p class="publication-authors">Surat Satsangi · Preetvanti Singh</p><p>Published in DELCON 2024, IEEE Delhi Section. Research on a multilayered approach to authentication and system security.</p><a class="button button-dark" href="https://ieeexplore.ieee.org/document/10866605/" target="_blank" rel="noopener">Read on IEEE Xplore ↗</a></div><div class="publication-doodle" aria-hidden="true">⌑<span>✳</span></div></article></section>
 
-    <section class="experience section-wrap" id="experience">
-      <div class="section-kicker">04 / THE JOURNEY SO FAR</div><div class="section-heading"><h2>Learning by <span class="serif-accent">doing.</span></h2><p>Each role has added a different lens to how I approach technology, teams and problem-solving.</p></div>
-      <div class="timeline">
-        <article class="timeline-item"><div class="timeline-date">APR 2026 — MAY 2026</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Web & Social Media Designer <span>· Remote</span></h3><span class="company">QuantumGrad</span></div><p>Created weekly content for Instagram, LinkedIn and X, updated website features, and supported digital presence and remote team workflows.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">JUN 2025 — JAN 2026</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Software Development Intern <span>· Remote</span></h3><span class="company">QuantumGrad</span></div><p>Developed and tested quantum AI-based software solutions for startup workflows; collaborated with distributed engineers and contributed to an 80% improvement in code reliability.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">MAR 2025 — APR 2025</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Cybersecurity & Ethical Hacking Intern</h3><span class="company">CODTECH IT Solutions</span></div><p>Identified system vulnerabilities and supported practical security assessments and improvements to security protocols.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">JUL 2023 — AUG 2023</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Trainee</h3><span class="company">Indian Space Research Organisation (ISRO)</span></div><p>Completed online training in space science, explored celestial bodies and their contributions to astronomical sciences, and participated in project discussions.</p></div></article>
-      </div>
-    </section>
+<section class="experience section-wrap" id="experience"><div class="section-kicker">04 / THE JOURNEY SO FAR</div><div class="section-heading"><h2>Learning by <span class="serif-accent">doing.</span></h2><p>Each role has added a different lens to how I approach technology, teams and problem-solving.</p></div><div class="timeline">
+  <article class="timeline-item"><div class="timeline-date">APR 2026 — MAY 2026</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Web & Social Media Designer <span>· Remote</span></h3><span class="company">QuantumGrad</span></div><p>Created weekly content for Instagram, LinkedIn and X, updated website features, and supported digital presence and remote team workflows.</p></div></article>
+  <article class="timeline-item"><div class="timeline-date">JUN 2025 — JAN 2026</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Software Development Intern <span>· Remote</span></h3><span class="company">QuantumGrad</span></div><p>Developed and tested quantum AI-based software solutions for startup workflows; collaborated with distributed engineers and contributed to an 80% improvement in code reliability.</p></div></article>
+  <article class="timeline-item"><div class="timeline-date">MAR 2025 — APR 2025</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Cybersecurity & Ethical Hacking Intern</h3><span class="company">CODTECH IT Solutions</span></div><p>Identified system vulnerabilities and supported practical security assessments and improvements to security protocols.</p></div></article>
+  <article class="timeline-item"><div class="timeline-date">JUL 2023 — AUG 2023</div><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><h3>Trainee</h3><span class="company">Indian Space Research Organisation (ISRO)</span></div><p>Completed online training in space science, explored celestial bodies and their contributions to astronomical sciences, and participated in project discussions.</p></div></article>
+</div></section>
 
-    <section class="education-section">
-      <div class="section-wrap education-grid"><div><div class="section-kicker">05 / THE ACADEMIC CHAPTER</div><h2>Built on a <span class="serif-accent">strong foundation.</span></h2><p class="education-intro">A computer science foundation, followed by deeper work across engineering systems and computational problem-solving.</p></div><div class="education-list"><article><span class="edu-year">2026</span><div><h3>Integrated M.Tech. — Engineering Systems</h3><p>Computer Science Specialisation · Dayalbagh Educational Institute</p><strong>CGPA 9.50 / 10.0</strong></div></article><article><span class="edu-year">2025</span><div><div class="edu-title-row"><h3>Integrated M.Sc. — Computer Science</h3><span class="edu-award">Director’s Medal</span></div><p>Dayalbagh Educational Institute</p><strong>CGPA 9.57 / 10.0</strong></div></article><article><span class="edu-year">2024</span><div><div class="edu-title-row"><h3>B.Sc. — Computer Science</h3><span class="edu-award">Director’s Medal</span></div><p>Dayalbagh Educational Institute</p><strong>CGPA 9.492 / 10.0</strong></div></article></div></div>
-    </section>
+<section class="education-section"><div class="section-wrap education-grid"><div><div class="section-kicker">05 / THE ACADEMIC CHAPTER</div><h2>Built on a <span class="serif-accent">strong foundation.</span></h2><p class="education-intro">A computer science foundation, followed by deeper work across engineering systems and computational problem-solving.</p></div><div class="education-list">
+  <article><span class="edu-year">2026</span><div><h3>Integrated M.Tech. — Engineering Systems</h3><p>Computer Science Specialisation · Dayalbagh Educational Institute</p><strong>CGPA 9.50 / 10.0</strong></div></article>
+  <article><span class="edu-year">2025</span><div><div class="edu-title-row"><h3>Integrated M.Sc. — Computer Science</h3><span class="edu-award">Director’s Medal</span></div><p>Dayalbagh Educational Institute</p><strong>CGPA 9.57 / 10.0</strong></div></article>
+  <article><span class="edu-year">2024</span><div><div class="edu-title-row"><h3>B.Sc. — Computer Science</h3><span class="edu-award">Director’s Medal</span></div><p>Dayalbagh Educational Institute</p><strong>CGPA 9.492 / 10.0</strong></div></article>
+</div></div></section>
 
-    <section class="toolbox section-wrap" id="toolbox"><div class="section-kicker">06 / MY TOOLBOX</div><div class="section-heading"><h2>Tools I think <span class="serif-accent">with.</span></h2><p>Technologies I’ve used across projects, experiments and learning.</p></div><div class="toolbox-grid"><div class="tool-group"><span class="tool-number">01</span><h3>AI & Machine Learning</h3><div class="tool-pills"><span>Machine Learning</span><span>Deep Learning</span><span>Generative AI</span><span>LLMs</span><span>NLP</span><span>RAG</span><span>Agentic AI</span><span>Explainable AI</span><span>Predictive Modelling</span></div></div><div class="tool-group"><span class="tool-number">02</span><h3>Frameworks & Engineering</h3><div class="tool-pills"><span>Python</span><span>Scikit-learn</span><span>PyTorch</span><span>TensorFlow</span><span>LangChain</span><span>LangGraph</span><span>Streamlit</span><span>APIs</span><span>Databases</span></div></div><div class="tool-group"><span class="tool-number">03</span><h3>Data & Development</h3><div class="tool-pills"><span>SQL</span><span>Data Analysis</span><span>Web Scraping</span><span>Web Development</span><span>Git</span><span>Visualisation</span><span>Cybersecurity basics</span></div></div><div class="tool-group"><span class="tool-number">04</span><h3>Beyond the code</h3><div class="tool-pills"><span>Technical Writing</span><span>Content Creation</span><span>Video Editing</span><span>Communication</span><span>Presentation</span><span>Digital Art</span></div></div></div>
-    </section>
+<section class="toolbox section-wrap" id="toolbox"><div class="section-kicker">06 / MY TOOLBOX</div><div class="section-heading"><h2>Tools I think <span class="serif-accent">with.</span></h2><p>Technologies I’ve used across projects, experiments and learning.</p></div><div class="toolbox-grid">
+  <div class="tool-group"><span class="tool-number">01</span><h3>AI & Machine Learning</h3><div class="tool-pills"><span>Machine Learning</span><span>Deep Learning</span><span>Generative AI</span><span>LLMs</span><span>NLP</span><span>RAG</span><span>Agentic AI</span><span>Explainable AI</span><span>Predictive Modelling</span></div></div>
+  <div class="tool-group"><span class="tool-number">02</span><h3>Frameworks & Engineering</h3><div class="tool-pills"><span>Python</span><span>Scikit-learn</span><span>PyTorch</span><span>TensorFlow</span><span>LangChain</span><span>LangGraph</span><span>Streamlit</span><span>APIs</span><span>Databases</span></div></div>
+  <div class="tool-group"><span class="tool-number">03</span><h3>Data & Development</h3><div class="tool-pills"><span>SQL</span><span>Data Analysis</span><span>Web Scraping</span><span>Web Development</span><span>Git</span><span>Visualisation</span><span>Cybersecurity basics</span></div></div>
+  <div class="tool-group"><span class="tool-number">04</span><h3>Beyond the code</h3><div class="tool-pills"><span>Technical Writing</span><span>Content Creation</span><span>Video Editing</span><span>Communication</span><span>Presentation</span><span>Digital Art</span></div></div>
+</div></section>
 
-    <section class="certifications-section section-wrap" id="certifications">
-      <div class="section-kicker">07 / CERTIFICATIONS & CONTINUOUS LEARNING</div>
-      <div class="section-heading"><h2>A little proof of <span class="serif-accent">always learning.</span></h2><p>Courses and credentials that have helped me explore AI, databases and modern application development.</p></div>
-      <div class="cert-grid">
-        <article class="cert-card"><span class="cert-provider">META</span><span class="cert-icon">✳</span><h3>Introduction to Databases</h3><p>Database fundamentals and concepts.</p><a class="cert-verify" href="https://coursera.org/share/fad7085096761c58f719ab3862011a62" target="_blank" rel="noopener">View certificate ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">IBM</span><span class="cert-icon">✳</span><h3>Advanced RAG with Vector Databases and Retrievers</h3><p>Retrieval-augmented generation and vector search.</p><a class="cert-verify" href="https://coursera.org/share/cc6de6ae55dafa976bf97a3391904fd5" target="_blank" rel="noopener">View certificate ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">COURSERA</span><span class="cert-icon">✳</span><h3>Develop Generative AI Applications: Get Started</h3><p>Building generative AI applications.</p><a class="cert-verify" href="https://coursera.org/share/8aea163e5c29e713011f5312a2afd223" target="_blank" rel="noopener">View certificate ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">IBM · CREDLY</span><span class="cert-icon">✳</span><h3>Make Agentic AI Work for You</h3><p>Exploring practical agentic AI applications.</p><a class="cert-verify" href="https://www.credly.com/badges/9d70ca4c-cb18-4ae0-9c51-ea4d88e571ab/linked_in_profile" target="_blank" rel="noopener">View verified badge ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">COURSERA</span><span class="cert-icon">✳</span><h3>Build AI Agents using MCP</h3><p>Building AI agents with the Model Context Protocol.</p><a class="cert-verify" href="https://coursera.org/share/805f9286ca3dfe40972ac35847eeb83a" target="_blank" rel="noopener">View certificate ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">IBM</span><span class="cert-icon">✳</span><h3>Agentic AI with LangChain and LangGraph</h3><p>Building agentic workflows and applications.</p><a class="cert-verify" href="https://coursera.org/share/185c397831c3119b9b3193d0d5e938c6" target="_blank" rel="noopener">View certificate ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">COURSERA</span><span class="cert-icon">✳</span><h3>AI and Machine Learning Algorithms and Techniques</h3><p>Exploring machine learning algorithms and techniques.</p><a class="cert-verify" href="https://coursera.org/share/4cfac7a23a7d8e3b206041a2ac3d13a8" target="_blank" rel="noopener">View certificate ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD</span><span class="cert-icon">✳</span><h3>Introduction to Responsible AI</h3><p>Responsible AI principles and practices.</p><a class="cert-verify" href="https://www.skills.google/public_profiles/c370970b-6134-458b-a1db-bbea81a969d3/badges/23384194?utm_medium=social&amp;utm_source=linkedin&amp;utm_campaign=ql-social-share" target="_blank" rel="noopener">View badge ↗</a></article>
-        <article class="cert-card"><span class="cert-provider">MICROSOFT</span><span class="cert-icon">✳</span><h3>Foundations of AI and Machine Learning</h3><p>Core concepts in AI and machine learning.</p></article>
-        <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD SKILL BOOST</span><span class="cert-icon">✳</span><h3>Prompt Design in Vertex AI</h3><p>Prompt design with Vertex AI.</p></article>
-        <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD SKILL BOOST</span><span class="cert-icon">✳</span><h3>Applying AI Principles with Google Cloud</h3><p>Responsible and practical AI principles.</p></article>
-        <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD SKILL BOOST</span><span class="cert-icon">✳</span><h3>Gen AI: Beyond the Chatbot</h3><p>Exploring generative AI beyond conversational interfaces.</p></article>
-      </div>
-      <p class="cert-footnote">Each linked credential opens its original verification page.</p>
-    </section>
+<section class="certifications-section section-wrap" id="certifications"><div class="section-kicker">07 / CERTIFICATIONS & CONTINUOUS LEARNING</div><div class="section-heading"><h2>A little proof of <span class="serif-accent">always learning.</span></h2><p>Courses and credentials that have helped me explore AI, databases and modern application development.</p></div><div class="cert-grid">
+  <article class="cert-card"><span class="cert-provider">META</span><span class="cert-icon">✳</span><h3>Introduction to Databases</h3><p>Database fundamentals and concepts.</p><a class="cert-verify" href="https://coursera.org/share/fad7085096761c58f719ab3862011a62" target="_blank" rel="noopener">View certificate ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">IBM</span><span class="cert-icon">✳</span><h3>Advanced RAG with Vector Databases and Retrievers</h3><p>Retrieval-augmented generation and vector search.</p><a class="cert-verify" href="https://coursera.org/share/cc6de6ae55dafa976bf97a3391904fd5" target="_blank" rel="noopener">View certificate ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">COURSERA</span><span class="cert-icon">✳</span><h3>Develop Generative AI Applications: Get Started</h3><p>Building generative AI applications.</p><a class="cert-verify" href="https://coursera.org/share/8aea163e5c29e713011f5312a2afd223" target="_blank" rel="noopener">View certificate ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">IBM · CREDLY</span><span class="cert-icon">✳</span><h3>Make Agentic AI Work for You</h3><p>Exploring practical agentic AI applications.</p><a class="cert-verify" href="https://www.credly.com/badges/9d70ca4c-cb18-4ae0-9c51-ea4d88e571ab/linked_in_profile" target="_blank" rel="noopener">View verified badge ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">COURSERA</span><span class="cert-icon">✳</span><h3>Build AI Agents using MCP</h3><p>Building AI agents with the Model Context Protocol.</p><a class="cert-verify" href="https://coursera.org/share/805f9286ca3dfe40972ac35847eeb83a" target="_blank" rel="noopener">View certificate ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">IBM</span><span class="cert-icon">✳</span><h3>Agentic AI with LangChain and LangGraph</h3><p>Building agentic workflows and applications.</p><a class="cert-verify" href="https://coursera.org/share/185c397831c3119b9b3193d0d5e938c6" target="_blank" rel="noopener">View certificate ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">COURSERA</span><span class="cert-icon">✳</span><h3>AI and Machine Learning Algorithms and Techniques</h3><p>Exploring machine learning algorithms and techniques.</p><a class="cert-verify" href="https://coursera.org/share/4cfac7a23a7d8e3b206041a2ac3d13a8" target="_blank" rel="noopener">View certificate ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD</span><span class="cert-icon">✳</span><h3>Introduction to Responsible AI</h3><p>Responsible AI principles and practices.</p><a class="cert-verify" href="https://www.skills.google/public_profiles/c370970b-6134-458b-a1db-bbea81a969d3/badges/23384194?utm_medium=social&amp;utm_source=linkedin&amp;utm_campaign=ql-social-share" target="_blank" rel="noopener">View badge ↗</a></article>
+  <article class="cert-card"><span class="cert-provider">MICROSOFT</span><span class="cert-icon">✳</span><h3>Foundations of AI and Machine Learning</h3><p>Core concepts in AI and machine learning.</p></article>
+  <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD SKILL BOOST</span><span class="cert-icon">✳</span><h3>Prompt Design in Vertex AI</h3><p>Prompt design with Vertex AI.</p></article>
+  <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD SKILL BOOST</span><span class="cert-icon">✳</span><h3>Applying AI Principles with Google Cloud</h3><p>Responsible and practical AI principles.</p></article>
+  <article class="cert-card"><span class="cert-provider">GOOGLE CLOUD SKILL BOOST</span><span class="cert-icon">✳</span><h3>Gen AI: Beyond the Chatbot</h3><p>Exploring generative AI beyond conversational interfaces.</p></article>
+</div><p class="cert-footnote">Each linked credential opens its original verification page.</p></section>
 
-    <section class="teaching-section" id="teaching">
-      <div class="section-wrap teaching-grid">
-        <div class="teaching-copy"><div class="section-kicker">08 / LEARN WITH SURAT</div><h2>I teach too. <span class="serif-accent">Come learn with me.</span></h2><p>I’m building a little learning space where I break down machine learning, AI and data concepts into approachable, engaging explanations. The goal is simple: make learning technology feel less intimidating and more fun.</p><a class="button button-dark" href="https://www.youtube.com/@LearnWithSurat" target="_blank" rel="noopener">Visit my YouTube channel <span>↗</span></a></div>
-        <div class="teaching-note"><span class="play-doodle">▶</span><span class="mono">A LITTLE LEARNING CORNER</span><strong>Learn something.<br/><em>Share something.</em><br/>Repeat.</strong><a href="https://www.youtube.com/@LearnWithSurat" target="_blank" rel="noopener">@LearnWithSurat ↗</a></div>
-      </div>
-    </section>
+<section class="teaching-section" id="teaching"><div class="section-wrap teaching-grid"><div class="teaching-copy"><div class="section-kicker">08 / LEARN WITH SURAT</div><h2>I teach too. <span class="serif-accent">Come learn with me.</span></h2><p>I’m building a little learning space where I break down machine learning, AI and data concepts into approachable, engaging explanations. The goal is simple: make learning technology feel less intimidating and more fun.</p><a class="button button-dark" href="https://www.youtube.com/@LearnWithSurat" target="_blank" rel="noopener">Visit my YouTube channel ↗</a></div><div class="teaching-note"><span class="play-doodle">▶</span><span class="mono">A LITTLE LEARNING CORNER</span><strong>Learn something.<br><em>Share something.</em><br>Repeat.</strong><a href="https://www.youtube.com/@LearnWithSurat" target="_blank" rel="noopener">@LearnWithSurat ↗</a></div></div></section>
 
-    <section class="beyond-code section-wrap" id="beyond-code">
-      <div class="section-kicker">09 / BEYOND THE ALGORITHMS</div>
-      <div class="beyond-grid">
-        <div class="beyond-copy"><h2>Some things are better expressed <span class="serif-accent">in words.</span></h2><p>Not everything I create lives in code. I love reading, writing and finding little ways to turn feelings into words.</p><p>I contributed two poems, <strong>“शायद”</strong> and <strong>“फूल”</strong>, to <em>Meet-Cute: Where Love Begins</em>, an anthology published by The Bookoholics and Paper Towns.</p><a class="text-link" href="https://amzn.in/d/01JlDP8e" target="_blank" rel="noopener">Find Meet-Cute: Where Love Begins on Amazon ↗</a></div>
-        <div class="poetry-cards"><article class="poem-card poem-one"><span>POEM 01</span><strong>शायद</strong><i>somewhere between a thought<br/>and a feeling…</i></article><article class="poem-card poem-two"><span>POEM 02</span><strong>फूल</strong><i>little things, quietly<br/>finding their way to bloom…</i></article><div class="anthology-note">MEET-CUTE: WHERE LOVE BEGINS <b>✳</b><small>THE BOOKOHOLICS × PAPER TOWNS</small></div></div>
-      </div>
-    </section>
+<section class="beyond-code section-wrap" id="beyond-code"><div class="section-kicker">09 / BEYOND THE ALGORITHMS</div><div class="beyond-grid"><div class="beyond-copy"><h2>Some things are better expressed <span class="serif-accent">in words.</span></h2><p>Not everything I create lives in code. I love reading, writing and finding little ways to turn feelings into words.</p><p>I contributed two poems, <strong>“शायद”</strong> and <strong>“फूल”</strong>, to <em>Meet-Cute: Where Love Begins</em>, an anthology published by The Bookoholics and Paper Towns.</p><a class="text-link" href="https://amzn.in/d/01JlDP8e" target="_blank" rel="noopener">Find Meet-Cute: Where Love Begins on Amazon ↗</a></div><div class="poetry-cards"><article class="poem-card poem-one"><span>POEM 01</span><strong>शायद</strong><i>somewhere between a thought<br>and a feeling…</i></article><article class="poem-card poem-two"><span>POEM 02</span><strong>फूल</strong><i>little things, quietly<br>finding their way to bloom…</i></article><div class="anthology-note">MEET-CUTE: WHERE LOVE BEGINS <b>✳</b><small>THE BOOKOHOLICS × PAPER TOWNS</small></div></div></div></section>
 
-    <section class="elsewhere section-wrap"><div class="section-kicker">10 / AROUND THE INTERNET</div><h2>More than just <span class="serif-accent">a résumé.</span></h2><div class="link-cards"><a class="link-card" href="https://github.com/SGeekSat" target="_blank" rel="noopener"><span class="link-icon">⌘</span><div><span class="link-label">CODE & PROJECTS</span><h3>GitHub</h3><p>Repositories, experiments and things I’m building.</p></div><span class="link-arrow">↗</span></a><a class="link-card" href="https://sgeeksat.github.io/deep-ml/" target="_blank" rel="noopener"><span class="link-icon">∑</span><div><span class="link-label">PRACTICE PORTFOLIO</span><h3>Deep-ML</h3><p>A visual log of my machine learning problem-solving practice.</p></div><span class="link-arrow">↗</span></a><a class="link-card" href="https://www.linkedin.com/in/suratsatsangi" target="_blank" rel="noopener"><span class="link-icon">in</span><div><span class="link-label">LET’S CONNECT</span><h3>LinkedIn</h3><p>Professional updates, ideas and conversations.</p></div><span class="link-arrow">↗</span></a><a class="link-card" href="https://www.youtube.com/@LearnWithSurat" target="_blank" rel="noopener"><span class="link-icon">▶</span><div><span class="link-label">TEACHING & EXPLAINERS</span><h3>Learn With Surat</h3><p>Making machine learning and technology easier to understand.</p></div><span class="link-arrow">↗</span></a><a class="link-card" href="https://mentallydotstill.wordpress.com" target="_blank" rel="noopener"><span class="link-icon">✎</span><div><span class="link-label">WORDS & THOUGHTS</span><h3>My Blog</h3><p>A little corner for writing beyond technology.</p></div><span class="link-arrow">↗</span></a></div></section>
+<section class="elsewhere section-wrap"><div class="section-kicker">10 / AROUND THE INTERNET</div><h2>More than just <span class="serif-accent">a résumé.</span></h2><div class="link-cards">
+  <a class="link-card" href="https://github.com/SGeekSat" target="_blank" rel="noopener"><span class="link-icon">⌘</span><div><span class="link-label">CODE & PROJECTS</span><h3>GitHub</h3><p>Repositories, experiments and things I’m building.</p></div><span class="link-arrow">↗</span></a>
+  <a class="link-card" href="https://sgeeksat.github.io/deep-ml/" target="_blank" rel="noopener"><span class="link-icon">∑</span><div><span class="link-label">PRACTICE PORTFOLIO</span><h3>Deep-ML</h3><p>A visual log of my machine learning problem-solving practice.</p></div><span class="link-arrow">↗</span></a>
+  <a class="link-card" href="https://www.linkedin.com/in/suratsatsangi" target="_blank" rel="noopener"><span class="link-icon">in</span><div><span class="link-label">LET’S CONNECT</span><h3>LinkedIn</h3><p>Professional updates, ideas and conversations.</p></div><span class="link-arrow">↗</span></a>
+  <a class="link-card" href="https://www.youtube.com/@LearnWithSurat" target="_blank" rel="noopener"><span class="link-icon">▶</span><div><span class="link-label">TEACHING & EXPLAINERS</span><h3>Learn With Surat</h3><p>Making machine learning and technology easier to understand.</p></div><span class="link-arrow">↗</span></a>
+  <a class="link-card" href="https://mentallydotstill.wordpress.com" target="_blank" rel="noopener"><span class="link-icon">✎</span><div><span class="link-label">WORDS & THOUGHTS</span><h3>My Blog</h3><p>A little corner for writing beyond technology.</p></div><span class="link-arrow">↗</span></a>
+</div></section>
 
-    <section class="contact-section" id="contact"><div class="contact-inner section-wrap"><div class="section-kicker">09 / YOUR TURN</div><div class="contact-spark">✳</div><h2>Have a good problem<br/>to <span class="serif-accent">solve together?</span></h2><p>I’m open to opportunities, collaborations and conversations around AI, machine learning and building useful things.</p><a class="button button-light" href="mailto:surasatsangi.dayalbagh@gmail.com">Let’s talk <span>↗</span></a><div class="contact-bottom"><span>Agra, India</span><span>Made with curiosity & a little caffeine.</span><a href="#home">Back to top ↑</a></div></div></section>
-  </main>
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">s.</span><span>surat satsangi</span></a><span>© <span id="year"></span> · Thoughtfully put together.</span><span class="footer-doodle">✳ ✳ ✳</span></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="contact-section" id="contact"><div class="contact-inner section-wrap"><div class="section-kicker">11 / YOUR TURN</div><div class="contact-spark">✳</div><h2>Have a good problem<br>to <span class="serif-accent">solve together?</span></h2><p>I’m open to opportunities, collaborations and conversations around AI, machine learning and building useful things.</p><a class="button button-light" href="mailto:surasatsangi.dayalbagh@gmail.com">Let’s talk ↗</a><div class="contact-bottom"><span>Agra, India</span><span>Made with curiosity & a little caffeine.</span><a href="#home">Back to top ↑</a></div></div></section>
+</main>
+<footer class="footer"><a class="brand" href="#home"><span class="brand-mark">S.</span><span>SURAT SATSANGI</span></a><span>© <span id="year"></span> · Thoughtfully put together.</span><span class="footer-doodle">✳ ✳ ✳</span></footer>
+<script src="script.js"></script>
+</body></html>
