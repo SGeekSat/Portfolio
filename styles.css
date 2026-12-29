@@ -73,3 +73,137 @@ body[data-theme="dark"] .nav-cta {
   background: #d9f06d;
   color: #171326;
 }
+/* =================================
+   FINAL THEME & CONTRAST REFINEMENT
+================================= */
+
+/* Keep academic and contact sections dark in BOTH themes */
+.education-section,
+.contact-section {
+    background: #21172d !important;
+    color: #fff8ed;
+}
+
+.education-grid h2,
+.education-list h3,
+.contact-inner h2 {
+    color: #fff8ed;
+}
+
+.education-intro,
+.education-list p,
+.contact-inner > p,
+.contact-bottom {
+    color: #d8ccdf;
+}
+
+/* Improve academic section visibility */
+.education-list article {
+    border-bottom-color: #55445f;
+}
+
+.edu-year,
+.education-list strong {
+    color: #d9f06d;
+}
+
+.edu-award {
+    background: #d9f06d;
+    color: #21172d;
+}
+
+/* Make social icons clearly visible */
+.link-icon {
+    background: #e5d5f2;
+    color: #49305f !important;
+    font-weight: 800;
+    font-size: 20px;
+    border: 1px solid #cbb4df;
+}
+
+/* Better contrast for social cards */
+.link-card {
+    color: #20182d;
+}
+
+.link-card h3 {
+    color: #20182d;
+    font-size: 19px;
+}
+
+.link-card p {
+    color: #62566b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.link-label {
+    color: #805b83;
+}
+
+/* Stronger dark-mode social cards */
+body[data-theme="dark"] .link-card {
+    background: #30263c;
+    border-color: #62516e;
+    color: #f8f0fc;
+}
+
+body[data-theme="dark"] .link-card h3 {
+    color: #fff8ff;
+}
+
+body[data-theme="dark"] .link-card p {
+    color: #d7c9df;
+}
+
+body[data-theme="dark"] .link-label {
+    color: #d7a9d9;
+}
+
+body[data-theme="dark"] .link-icon {
+    background: #e5d5f2;
+    color: #49305f !important;
+}
+
+/* Improve text readability in dark mode */
+body[data-theme="dark"] .hero-sub,
+body[data-theme="dark"] .intro-text p,
+body[data-theme="dark"] .section-heading p,
+body[data-theme="dark"] .timeline-content p,
+body[data-theme="dark"] .beyond-copy p,
+body[data-theme="dark"] .teaching-copy p {
+    color: #d8cde1;
+}
+
+/* Make small text less tiny */
+.project-info p,
+.cert-card p,
+.timeline-content p,
+.intro-text p,
+.education-list p {
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+/* Improve section labels */
+.section-kicker,
+.project-type,
+.cert-provider,
+.link-label {
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* More visible navigation CTA */
+.nav-contact {
+    background: #d9f06d;
+    color: #20182d !important;
+    font-weight: 800;
+}
+
+/* Clearer buttons */
+.button-light {
+    background: #d9f06d;
+    color: #20182d !important;
+    font-weight: 800;
+}
