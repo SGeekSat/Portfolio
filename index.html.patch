@@ -1,7 +1,0 @@
---- a/index.html
-+++ b/index.html
-@@
--        <h1>Hi, I’m Surat.<br />I turn <span class="serif-accent">curiosity</span><br />into <span class="highlight-word">code.</span></h1>
--        <p class="hero-sub">AI/ML engineer in the making, analytical thinker by training, and a lifelong learner who likes building things that make sense <em>and</em> make a difference.</p>
-+        <h1>Hi, I’m Surat.<br />I build <span class="serif-accent">ideas</span><br />into <span class="highlight-word">intelligent experiences.</span></h1>
-+        <p class="hero-sub">I’m an AI/ML engineer and analytical thinker exploring machine learning, GenAI and data. I enjoy turning complex questions into useful, thoughtful technology.</p>
