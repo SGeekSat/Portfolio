@@ -125,3 +125,135 @@ document.addEventListener('keydown', (event) => {
     menuToggle?.focus();
   }
 });
+
+/* =========================================
+   SCROLL PROGRESS INDICATOR
+========================================= */
+
+const progressFill = document.querySelector('.scroll-progress-fill');
+const progressStar = document.querySelector('.scroll-progress-star');
+
+let scrollTicking = false;
+
+function updateScrollProgress() {
+    const scrollableHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+    const progress = scrollableHeight > 0
+        ? Math.min(100, (window.scrollY / scrollableHeight) * 100)
+        : 0;
+
+    if (progressFill) {
+        progressFill.style.height = `${progress}%`;
+    }
+
+    if (progressStar) {
+        progressStar.style.top = `${progress}%`;
+    }
+
+    scrollTicking = false;
+}
+
+window.addEventListener('scroll', () => {
+    if (!scrollTicking) {
+        requestAnimationFrame(updateScrollProgress);
+        scrollTicking = true;
+    }
+}, { passive: true });
+
+window.addEventListener('resize', updateScrollProgress);
+updateScrollProgress();
+
+
+/* =========================================
+   SCROLL-TRIGGERED CONTENT REVEALS
+========================================= */
+
+const revealElements = document.querySelectorAll(`
+    .section-kicker,
+    .intro h2,
+    .intro-text p,
+    .section-heading h2,
+    .section-heading p,
+    .project-card,
+    .publication-card,
+    .timeline-item,
+    .education-grid > *,
+    .tool-group,
+    .cert-card,
+    .teaching-grid > *,
+    .beyond-grid > *,
+    .link-card,
+    .contact-inner > *
+`);
+
+revealElements.forEach((element, index) => {
+    element.setAttribute('data-reveal', 'true');
+
+    // Small stagger between neighbouring elements
+    if (element.matches('.project-card, .cert-card, .tool-group, .link-card')) {
+        element.setAttribute(
+            'data-reveal-delay',
+            String((index % 4) + 1)
+        );
+    }
+});
+
+if ('IntersectionObserver' in window && !reduceMotion) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -45px 0px'
+    });
+
+    revealElements.forEach(element => revealObserver.observe(element));
+} else {
+    revealElements.forEach(element => {
+        element.classList.add('is-visible');
+    });
+}
+
+
+/* =========================================
+   SCROLL-BASED PARALLAX
+========================================= */
+
+const parallaxElements = document.querySelectorAll(`
+    .ambient-one,
+    .ambient-two,
+    .sticker-one,
+    .contact-spark
+`);
+
+if (!reduceMotion) {
+    let parallaxFrame = false;
+
+    function updateParallax() {
+        const scrollY = window.scrollY;
+
+        parallaxElements.forEach((element, index) => {
+            const speed = index % 2 === 0 ? 0.045 : -0.035;
+            const movement = scrollY * speed;
+
+            element.style.setProperty(
+                '--parallax-y',
+                `${movement}px`
+            );
+        });
+
+        parallaxFrame = false;
+    }
+
+    window.addEventListener('scroll', () => {
+        if (!parallaxFrame) {
+            requestAnimationFrame(updateParallax);
+            parallaxFrame = true;
+        }
+    }, { passive: true });
+}
